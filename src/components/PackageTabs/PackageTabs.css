@@ -1,0 +1,29 @@
+.package-tabs-container {
+  border-bottom: 1px solid var(--border-color);
+  margin-bottom: 24px;
+}
+
+.package-tabs {
+  display: flex;
+  gap: 32px;
+}
+
+.pkg-tab {
+  padding-bottom: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-gray);
+  background: none;
+  border-bottom: 3px solid transparent; /* Invisible border by default */
+  transition: all 0.2s;
+}
+
+.pkg-tab.active {
+  color: #000;
+  font-weight: 700;
+  border-bottom-color: #000; /* Black underline for active */
+}
+
+.pkg-tab:hover:not(.active) {
+  color: #000;
+}

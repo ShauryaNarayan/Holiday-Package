@@ -1,0 +1,130 @@
+/* Main Container */
+.search-filters-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* Space between the Input Row and Hotel Row */
+  margin-bottom: 24px;
+  background-color: transparent; /* Removes the single white box background */
+}
+
+/* --- TOP ROW --- */
+.search-top-row {
+  display: flex;
+  align-items: flex-end; /* Aligns inputs with the button */
+  gap: 16px;
+}
+
+.filter-input-group {
+  flex: 1; /* Makes all 3 inputs equal width */
+  display: flex;
+  flex-direction: column;
+}
+
+.filter-label {
+  font-size: 11px;
+  color: #888;
+  margin-bottom: 6px;
+  font-weight: 500;
+  margin-left: 2px;
+}
+
+.filter-input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #dfe1e6;
+  border-radius: 6px; /* Rounded corners for individual boxes */
+  font-size: 14px;
+  color: var(--text-dark);
+  font-weight: 500;
+  outline: none;
+  background-color: #fff; /* White background for EACH box */
+  transition: border-color 0.2s;
+}
+
+.filter-input:focus {
+  border-color: #000;
+}
+
+/* Search Button */
+.search-btn {
+  background-color: #000;
+  color: white;
+  width: 48px; 
+  height: 46px; /* Matches the input height visually */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  flex-shrink: 0; /* Prevents button from squishing */
+}
+
+/* --- BOTTOM ROW --- */
+.search-bottom-row {
+  display: flex;
+  align-items: center;
+  gap: 32px; /* Space between Hotel stars and Lunch options */
+}
+
+.hotel-standard-group {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.filter-label-inline {
+  font-size: 12px;
+  font-weight: 600;
+  color: #333;
+}
+
+.star-buttons {
+  display: flex;
+  gap: 4px;
+}
+
+.star-btn {
+  border: 1px solid #dfe1e6;
+  background: white;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 4px;
+  color: #666;
+  cursor: pointer;
+}
+
+.star-btn.active {
+  background-color: #000;
+  color: #fff;
+  border-color: #000;
+}
+
+/* Addons */
+.addons-group {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  color: #333;
+}
+
+.checkbox-label input {
+  accent-color: #000; /* Makes the checkbox black when checked */
+  width: 14px;
+  height: 14px;
+}
+
+.info-icon {
+  font-size: 12px;
+  color: #999;
+  cursor: pointer;
+}

@@ -1,0 +1,44 @@
+.fare-summary {
+  background-color: #1e293b; /* Dark Slate Blue */
+  color: white;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 0 0 8px 8px; /* Rounded bottom only */
+  margin-bottom: 24px;
+}
+
+.fare-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.fare-label {
+  font-size: 12px;
+  opacity: 0.8;
+  margin-bottom: 2px;
+}
+
+.fare-time {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.fare-price {
+  font-size: 18px;
+  font-weight: 700;
+  margin-left: 8px;
+}
+
+.total-label {
+  text-align: right;
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.total-price {
+  font-size: 22px;
+  font-weight: 800;
+}

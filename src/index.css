@@ -1,0 +1,55 @@
+:root {
+  /* --- Global Color Palette (Based on the Design) --- */
+  --primary-blue: #0052cc;     /* Main action color */
+  --primary-green: #00c268;    /* Brand Logo color */
+  --secondary-bg: #f4f6f8;     /* Light gray app background */
+  --white: #ffffff;
+  
+  --text-dark: #172b4d;        /* Headings */
+  --text-gray: #5e6c84;        /* Secondary text */
+  --border-color: #dfe1e6;     /* Light borders */
+  
+  --sidebar-width: 260px;      /* Fixed width for sidebar */
+}
+
+/* Reset default browser spacing */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--secondary-bg);
+  color: var(--text-dark);
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden; /* Prevent body scroll, we scroll the main content area instead */
+}
+
+/* --- Utility Classes we will use in App.jsx --- */
+
+/* The main container that holds Sidebar + Content */
+.app-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+}
+
+/* The right side area where the dashboard lives */
+.main-content {
+  flex: 1; /* Takes up all remaining space */
+  padding: 30px;
+  overflow-y: auto; /* Allows scrolling only in this area */
+}
+
+/* Common Button Styles */
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}
+
+
+

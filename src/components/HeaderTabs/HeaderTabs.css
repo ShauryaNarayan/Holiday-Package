@@ -1,0 +1,25 @@
+.header-tabs {
+  display: flex;
+  gap: 16px; /* Space between buttons */
+  margin-bottom: 24px;
+}
+
+.tab-pill {
+  padding: 10px 24px;
+  border-radius: 50px; /* Fully rounded corners */
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  background-color: transparent;
+  color: #888;
+}
+
+.tab-pill.active {
+  background-color: #000; /* Black background */
+  color: #fff;            /* White text */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.tab-pill:hover:not(.active) {
+  background-color: #f0f0f0;
+}

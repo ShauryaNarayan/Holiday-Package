@@ -1,0 +1,33 @@
+.route-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid var(--border-color);
+  border-bottom: none; /* Connects visually to the element below it */
+  border-radius: 8px 8px 0 0;
+  padding: 20px;
+  background-color: var(--white);
+  margin-top: 10px;
+}
+
+.route-group {
+  flex: 1;
+}
+
+.route-label {
+  font-size: 11px;
+  color: #888;
+  margin-bottom: 4px;
+}
+
+.route-value {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.route-arrow {
+  padding: 0 20px;
+  color: #ccc;
+  font-size: 20px;
+}

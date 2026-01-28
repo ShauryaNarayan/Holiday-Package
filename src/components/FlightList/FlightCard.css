@@ -1,0 +1,133 @@
+/* Container */
+.flight-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+  transition: all 0.2s ease-in-out; /* Smooth transition */
+  position: relative;
+}
+
+/* --- NEW: Hover Effect --- */
+/* When hovering, show blue border and light blue background */
+.flight-card:hover {
+  border-color: #0052cc;
+  background-color: #f8fbff;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 82, 204, 0.15);
+}
+
+/* --- Selected State (Overrides Hover) --- */
+.flight-card.selected {
+  border: 2px solid #0052cc; /* Thicker border when selected */
+  background-color: #f0f7ff;
+  box-shadow: none; /* Optional: remove shadow when selected to look "pressed" */
+}
+
+/* Header */
+.fc-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.airline-logo {
+  width: 24px;
+  height: 24px;
+  background-color: #ef4444; 
+  border-radius: 4px;
+}
+
+.airline-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+}
+
+.flight-num {
+  font-size: 11px;
+  color: #888;
+  margin-top: 2px;
+}
+
+/* Route Info */
+.fc-route {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.time-big {
+  font-size: 16px;
+  font-weight: 700;
+  color: #000;
+}
+
+.city-code {
+  font-size: 11px;
+  color: #666;
+}
+
+.duration-group {
+  text-align: center;
+  flex: 1;
+}
+
+.duration-text {
+  font-size: 11px;
+  color: #666;
+}
+
+.duration-line {
+  height: 1px;
+  background: #ccc;
+  width: 60%;
+  margin: 2px auto;
+}
+
+.stop-info {
+  font-size: 10px;
+  color: #ef4444;
+}
+
+/* Pricing */
+.fc-pricing {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.price-tag {
+  font-size: 15px;
+  font-weight: 700;
+  color: #000;
+}
+
+.fc-badge {
+  font-size: 10px;
+  background: #eab308;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+/* Footer */
+.fc-footer {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.footer-link {
+  font-size: 10px;
+  color: #666;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
